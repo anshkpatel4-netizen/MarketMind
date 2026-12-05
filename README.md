@@ -1,0 +1,2 @@
+# MarketMind
+Investing Platform 
